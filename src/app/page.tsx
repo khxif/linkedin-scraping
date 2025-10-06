@@ -81,7 +81,7 @@ export default function Home() {
         </Form>
       </div>
 
-      {isLoading && <>Loading...</>}
+      {isLoading && !reportData && <>Loading...</>}
       {!isLoading && reportData && (
         <div className="prose prose-lg max-w-full mx-auto break-words px-4 md:px-10">
           <Markdown
