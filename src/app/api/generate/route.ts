@@ -12,7 +12,7 @@ export async function POST(req: Request) {
       api_key: process.env.SCRAPING_DOG_API_KEY,
       type: 'profile',
       linkId: name,
-      premium: 'false',
+      premium: 'true',
     };
     const response = await axios.get(url, { params });
 

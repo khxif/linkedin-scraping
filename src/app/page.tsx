@@ -32,7 +32,6 @@ export default function Home() {
     queryKey: ['report', eventId],
     queryFn: () => getReport(eventId),
     enabled: !!eventId,
-    refetchInterval: eventId ? 2000 : false,
   });
   console.log(reportData?.output[0]?.content);
 
